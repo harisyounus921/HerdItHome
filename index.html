@@ -1,40 +1,104 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Herd It Home</title>
-<meta name="description" content="Herd It Home: swipe cute farm animals home and scare away the lion and snake. A farm lane game for children.">
-<link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbf5">
+  <title>Herd It Home — Little hooves. Big adventures.</title>
+  <meta name="description" content="Swipe, tap and smile! Bring cute farm animals home in 72 stops across 12 colourful lands. Free on iPhone, iPad and Android. No ads or in-app purchases.">
+  <meta property="og:title" content="Herd It Home — Little hooves. Big adventures.">
+  <meta property="og:description" content="A little farm. A big adventure. Meet your herd and try a playful preview. Free on iPhone, iPad and Android.">
+  <meta property="og:image" content="https://harisyounus.online/HerdItHome/header.jpg">
+  <meta property="og:url" content="https://harisyounus.online/HerdItHome/">
+  <link rel="icon" href="icon.png">
+  <link rel="preload" href="assets/lilita-one.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="preload" href="assets/lion.png" as="image" type="image/png">
+  <link rel="stylesheet" href="home.css?v=20261225-2">
+  <script src="home.js?v=20261225-2" defer></script>
 </head>
 <body>
-<header class="top"><div class="inner">
-  <img src="icon.png" alt="">
-  <a class="name" href="index.html">Herd It Home</a>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Herd It Home, home"><img src="icon.png" width="44" height="44" alt=""><span>Herd It Home<span class="brand-note">A little farm. A big adventure.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#how-to-play">How to play</a><a href="#explore">Explore</a><a href="#parents">For parents</a></nav>
+    <a class="button button-small" href="#download">Get the game</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="tiny-sun" aria-hidden="true">☀</span> YOUR NEXT HAPPY LITTLE ADVENTURE</span>
+      <h1 id="hero-title">Little hooves.<br><span>Big adventures.</span></h1>
+      <p class="hero-description">A cow in the wrong lane. A chicken on a mission. And one cheeky lion. Your farm friends need a little help getting home!</p>
+      <div class="hero-actions"><a class="button" href="#download">Let’s herd them home</a><a class="text-link" href="#how-to-play"><span class="play-icon" aria-hidden="true">▶</span> Try a little taster</a></div>
+      <div class="hero-reassurance"><span>Free to play</span><span>No ads</span><span>No in-app purchases</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="photo-landscape"><img src="assets/hero.webp" width="1440" height="960" alt="Meet the herd: a cow in a straw hat, a chicken, a goat, a lion and a snake on their sunny farm" fetchpriority="high"></div>
+      <div class="hero-phone"><img src="assets/gameplay.webp" width="650" height="1409" alt="Actual gameplay: swipe cows, goats and chickens into their matching pens"><span class="phone-camera" aria-hidden="true"></span></div>
+      <div class="floating-note note-top"><span aria-hidden="true">★</span><span><strong>72 little adventures</strong>One very happy herd</span></div>
+      <div class="floating-note note-bottom"><span class="heart" aria-hidden="true">♥</span> Small swipes. Big smiles.</div>
+      <span class="hero-flower" aria-hidden="true">✿</span>
+    </div>
+  </section>
 
-<main>
-  <img class="hero" src="header.jpg" alt="Herd It Home: a cow, goat, chicken, lion and snake">
-  <h1>Swipe the farm animals home!</h1>
-  <p>Cows, chickens and goats trot up three farm lanes. Swipe each one into its own pen, and tap the cheeky lion and
-  sneaky snake to scare them away. Win stars on 72 stops across 12 lands, open 20 animal looks, dress your animals in
-  hats from the Farm Shop, and play with friends.</p>
-  <ul>
-    <li>Made for children: nothing to read, type or buy</li>
-    <li>No adverts and no in-app purchases</li>
-    <li>No chat: friends are added by code, with a grown-up check</li>
-    <li>Works offline</li>
-  </ul>
-  <p>
-    <a class="button" href="https://apps.apple.com/app/id6835035531">App Store</a>
-    <a class="button" href="support.html">Get help</a>
-  </p>
+  <div class="facts-wrap"><div class="container facts"><p><strong>12</strong><span>colourful lands</span></p><p><strong>72</strong><span>stops to discover</span></p><p><strong>20</strong><span>animal looks</span></p><p><strong>90 sec</strong><span>of “one more go!”</span></p></div></div>
+
+  <section class="play-section section-space" id="how-to-play" aria-labelledby="play-title">
+    <div class="container play-layout">
+      <div class="play-copy"><span class="eyebrow">SWIPE. TAP. SMILE.</span><h2 id="play-title">A little nudge.<br>A happy home.</h2><p>Three lanes, three pens, and a whole lot of personality. It’s easy to get started — and hard to resist another round.</p>
+        <ul class="play-steps"><li><span class="step-icon" aria-hidden="true">↔</span><div><h3>Find their happy place</h3><p>Swipe cows, chickens and goats into the lane of their own pen.</p></div></li><li><span class="step-icon" aria-hidden="true">☝</span><div><h3>Give them a little boost</h3><p>In the right lane? Tap to send your animal dashing home.</p></div></li><li><span class="step-icon" aria-hidden="true">!</span><div><h3>Outsmart the cheeky visitors</h3><p>Tap the lion and snake to scare them away. Nobody gets hurt!</p></div></li></ul>
+      </div>
+      <div class="demo-card">
+        <div class="demo-heading"><span class="eyebrow">GIVE IT A GO</span><span class="demo-score" id="demo-score">0 / 3 home</span></div>
+        <h3 id="demo-title">Can you get the cow home?</h3>
+        <p class="demo-hint" id="demo-hint">Swipe to the matching lane, then tap the animal. Or tap its pen.</p>
+        <div class="farm-demo" id="farm-demo" role="group" aria-label="Interactive farm preview">
+          <div class="demo-pens"><button class="pen" type="button" data-lane="0" aria-label="Send animal to chicken pen"><img src="assets/chicken.webp" alt="" width="80" height="80"><span>Chicken</span></button><button class="pen" type="button" data-lane="1" aria-label="Send animal to goat pen"><img src="assets/goat.webp" alt="" width="80" height="80"><span>Goat</span></button><button class="pen" type="button" data-lane="2" aria-label="Send animal to cow pen"><img src="assets/cow.webp" alt="" width="80" height="80"><span>Cow</span></button></div>
+          <div class="demo-lanes" aria-hidden="true"><span></span><span></span><span></span></div>
+          <button class="demo-animal" id="demo-animal" type="button" aria-label="Cow in middle lane. Use left and right arrow keys to move, then Enter to send home."><img id="demo-animal-image" src="assets/cow.webp" width="140" height="140" alt="Cow" draggable="false"></button>
+          <div class="demo-complete" id="demo-complete" hidden><span aria-hidden="true">★★★</span><h3>Home sweet home!</h3><p>You’ve got the hang of it.</p><button class="button button-small" id="demo-replay" type="button">Play again</button></div>
+        </div>
+        <p class="demo-feedback" id="demo-feedback" role="status" aria-live="polite">Three little friends are waiting for you.</p><p class="demo-disclaimer">A tiny web taster. The full adventure is in the app.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-space" id="explore" aria-labelledby="explore-title">
+    <div class="section-heading"><div><span class="eyebrow">MORE THAN A TRIP TO THE BARN</span><h2 id="explore-title">So much little joy<br>to discover.</h2></div><p>Earn your stars. Find your favourite hat.<br>Make every visit to the farm your own.</p></div>
+    <div class="gallery-grid">
+      <button type="button" class="gallery-card" data-image="map" data-title="A whole world of happy detours" data-description="Explore 72 stops across 12 lands, from Sunny Farm to Fantasy Skies."><div class="screenshot-wrap screenshot-blue"><img src="assets/map.webp" width="650" height="1409" alt="The colourful world map with islands and stops to unlock" loading="lazy"><span class="image-badge">12 LANDS TO LOVE</span><span class="expand-icon" aria-hidden="true">⤢</span></div><h3>A whole world of happy detours</h3><p>Follow the map, collect stars, and see where those little hooves take you.</p><span class="sr-only">Open screenshot</span></button>
+      <button type="button" class="gallery-card" data-image="hats" data-title="Big personality. Tiny hats." data-description="Spend coins earned in the game on hats and decorations. Coins cannot be bought with real money."><div class="screenshot-wrap screenshot-peach"><img src="assets/hats.webp" width="650" height="1409" alt="The Farm Shop with a selection of fun hats for your animals" loading="lazy"><span class="image-badge">DRESS UP YOUR HERD</span><span class="expand-icon" aria-hidden="true">⤢</span></div><h3>Big personality. Tiny hats.</h3><p>Unlock animal looks and spend your hard-earned farm coins on a new favourite hat.</p><span class="sr-only">Open screenshot</span></button>
+      <button type="button" class="gallery-card" data-image="friends" data-title="Happier with a little company" data-description="Play together with 2 or 3 players on separate devices. Adding friends needs a grown-up check. Online play needs internet."><div class="screenshot-wrap screenshot-green"><img src="assets/friends.webp" width="650" height="1409" alt="An online farm round with friends playing together" loading="lazy"><span class="image-badge">BRING YOUR FRIENDS</span><span class="expand-icon" aria-hidden="true">⤢</span></div><h3>Happier with a little company</h3><p>Herd together on your own phones. Friend codes, a grown-up check, and no chat.</p><span class="sr-only">Open screenshot</span></button>
+    </div>
+  </section>
+
+  <section class="world-section section-space" aria-labelledby="world-title"><div class="container">
+    <div class="section-heading"><div><span class="eyebrow">A CHANGE OF SCENERY</span><h2 id="world-title">Same little herd.<br>Whole new worlds.</h2></div><p>From forest trails to snowy days, there’s<br>always somewhere lovely to go next.</p></div>
+    <div class="world-grid"><figure><img src="assets/forest.webp" width="650" height="650" alt="Green forest trees alongside the farm lanes" loading="lazy"><figcaption><span>A walk on the leafy side</span><h3>Forest Woods</h3></figcaption></figure><figure><img src="assets/beach.webp" width="650" height="650" alt="Tropical palm trees and sunny beach farm lanes" loading="lazy"><figcaption><span>A little sunshine, please</span><h3>Sunny Beach</h3></figcaption></figure><figure><img src="assets/winter.webp" width="650" height="650" alt="Snow-covered trees and wintry farm lanes" loading="lazy"><figcaption><span>Cosy hats recommended</span><h3>Winter Wonderland</h3></figcaption></figure></div>
+    <p class="world-footnote">…and nine more lands waiting to be explored.</p>
+  </div></section>
+
+  <section class="container section-space parents-layout" id="parents" aria-labelledby="parents-title">
+    <div class="parents-copy"><span class="eyebrow">A LITTLE NOTE FOR GROWN-UPS</span><h2 id="parents-title">Their happy place.<br>Your peace of mind.</h2><p>Made for little hands and big imaginations. Simple controls, gentle cartoon fun, and room to discover at their own pace.</p><a class="text-link" href="support.html">Visit the parent & support guide</a><div class="parent-animals" aria-hidden="true"><img src="assets/chicken.webp" width="140" height="140" alt="" loading="lazy"><img src="assets/cow.webp" width="170" height="170" alt="" loading="lazy"><img src="assets/goat.webp" width="140" height="140" alt="" loading="lazy"></div></div>
+    <div class="parent-checks"><article><span aria-hidden="true">✓</span><div><h3>Playtime, without the interruptions</h3><p>No adverts. No in-app purchases. Hats and helpers are earned by playing.</p></div></article><article><span aria-hidden="true">✓</span><div><h3>Little friends, thoughtful boundaries</h3><p>No chat. A grown-up check before adding friends, opening a store, or turning on Game news.</p></div></article><article><span aria-hidden="true">✓</span><div><h3>Farm fun, wherever you are</h3><p>Play solo without internet. Online friends and leaderboards need a connection.</p></div></article></div>
+  </section>
+
+  <section class="faq-section container" aria-labelledby="faq-title"><div><span class="eyebrow">GOOD TO KNOW</span><h2 id="faq-title">A few little questions.</h2></div><div class="faq-list"><details><summary>Is Herd It Home really free?</summary><p>Yes! The game is free to download, with no ads and no in-app purchases. You earn coins through play to use in the Farm Shop.</p></details><details><summary>Can we play without internet?</summary><p>Yes. Solo play works offline, so the herd can come along on trips. Playing with friends and using online leaderboards needs an internet connection.</p></details><details><summary>How does playing with friends work?</summary><p>Two or three friends can play together on their own phones or tablets. Add each other with a friend code and a grown-up check on both devices. There’s no chat or public player search.</p></details><details><summary>Where can I get help?</summary><p>Our <a href="support.html">support page</a> has more answers and contact details. You can also read our <a href="privacy.html">privacy policy</a> or learn how to <a href="delete-data.html">request data deletion</a>.</p></details></div></section>
+
+  <section class="social-section container" id="follow" aria-labelledby="social-title">
+    <div class="social-copy"><span class="eyebrow">MORE LITTLE FARM MOMENTS</span><h2 id="social-title">Keep up with the herd.</h2><p>Find more farm fun and little adventures on our social channels.</p></div>
+    <div class="social-links">
+      <a class="social-link" href="https://www.tiktok.com/@herdithome" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon-tiktok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.7 2H13v13.6a3.2 3.2 0 1 1-2.8-3.2V8.7a6.9 6.9 0 1 0 6.5 6.9V8.8a9.4 9.4 0 0 0 5.4 1.7V6.8A5.5 5.5 0 0 1 16.7 2Z"/></svg></span><span><strong>TikTok</strong><span>@herdithome</span></span><span class="sr-only"> (opens in a new tab)</span></a>
+      <a class="social-link" href="https://www.youtube.com/channel/UCO9N3-ZHK3krXDh67Xiit-g" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon-youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7s-.2-1.6-.9-2.3c-.8-.9-1.8-.9-2.2-1C16.8 3.5 12 3.5 12 3.5s-4.8 0-7.9.2c-.4.1-1.4.1-2.2 1C1.2 5.4 1 7 1 7S.8 8.8.8 10.7v1.8C.8 14.4 1 16.2 1 16.2s.2 1.6.9 2.3c.8.9 1.9.9 2.4 1 1.7.2 7.7.3 7.7.3s4.8 0 7.9-.3c.4 0 1.4-.1 2.2-1 .7-.7.9-2.3.9-2.3s.2-1.8.2-3.7v-1.8C23.2 8.8 23 7 23 7ZM9.7 15.5v-8l6.2 4-6.2 4Z"/></svg></span><span><strong>YouTube</strong><span>Herd It Home</span></span><span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </section>
+
+  <section class="download-section" id="download" aria-labelledby="download-title"><div class="container download-inner"><img src="icon.png" alt="" width="88" height="88" loading="lazy"><span class="eyebrow">THE BARN DOOR IS OPEN</span><h2 id="download-title">Your herd is waiting.</h2><p>A few little swipes. A whole lot of happy.<br>Take the farm along for the ride.</p><div class="store-links"><a class="store-button" href="https://apps.apple.com/app/id6835035531"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.1 12.3c0-2 1.6-3 1.7-3.1-1-1.4-2.5-1.6-3-1.6-1.3-.2-2.5.8-3.2.8-.6 0-1.7-.8-2.7-.8-1.4 0-2.7.8-3.4 2-1.5 2.5-.4 6.2 1 8.3.7 1 1.5 2 2.6 2 1 0 1.4-.7 2.7-.7 1.2 0 1.6.7 2.7.6 1.1 0 1.9-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2-.8-2-3.2ZM15 6.2c.6-.8 1.1-1.9 1-3-.9.1-2 .6-2.7 1.4-.6.6-1.2 1.7-1 2.8 1 .1 2-.5 2.7-1.2Z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=com.haris.herdithome"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.2v17.6L14.3 12 4 3.2Zm1.8-.7 11.1 6.4-2 1.8L5.8 2.5Zm12.4 7.2 2.2 1.3c.8.5.8 1.5 0 2l-2.2 1.3-2.7-2.3 2.7-2.3Zm-1.3 5.4L5.8 21.5l9.1-8.2 2 1.8Z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div><p class="download-note">For iPhone, iPad & Android · Free · No ads · No in-app purchases</p></div></section>
 </main>
-
-<footer>&copy; 2026 HerdItHome &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="delete-data.html">Delete your data</a></footer>
+<footer class="site-footer container"><a class="brand" href="index.html"><img src="icon.png" width="36" height="36" alt=""><span>Herd It Home</span></a><p>Made for small swipes and big smiles.</p><nav aria-label="Footer navigation"><a href="https://www.tiktok.com/@herdithome" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.youtube.com/channel/UCO9N3-ZHK3krXDh67Xiit-g" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only"> (opens in a new tab)</span></a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="delete-data.html">Delete your data</a></nav><small>© 2026 Herd It Home</small></footer>
+<dialog class="screenshot-dialog" id="screenshot-dialog" aria-labelledby="dialog-title"><div class="dialog-bar"><h2 id="dialog-title">Game screenshot</h2><button type="button" class="dialog-close" aria-label="Close screenshot">✕</button></div><img id="dialog-image" alt=""><p id="dialog-description"></p></dialog>
 </body>
 </html>
